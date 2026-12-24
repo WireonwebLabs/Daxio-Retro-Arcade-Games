@@ -14,19 +14,19 @@
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="Daxio banner" />
-  <img src="assets/screenshot-1.png" width="230" alt="Daxio screenshot 1" />
+  <img src="assets/screenshot-1.webp" width="230" alt="Daxio screenshot 1" />
   <img src="assets/screenshot-2.png" width="230" alt="Daxio screenshot 2" />
   <img src="assets/screenshot-3.png" width="230" alt="Daxio screenshot 3" />
-  <img src="assets/screenshot-4.png" width="230" alt="Daxio screenshot 4" />
+  <img src="assets/screenshot-4.webp" width="230" alt="Daxio screenshot 4" />
 </p>
 
 ## Features
 
-- **Key Features & Arcade Highlights:** Extensive 8-Bit Library: Enjoy a diverse selection of original retro genres, including top-down arcade shooters, scrolling action titles, maze puzzles, and pinball mechanics.
 - **Low Storage & Data Footprint:** Optimized architecture keeps the overall app footprint compact, allowing fast load times and smooth performance across supported hardware.
 - **Responsive Control Scheme:** Play with a modern, high-contrast, tactile virtual touch layout inspired by classic arcade controls.
 - **Seamless Session Progress:** Keep track of your high scores and record your gameplay sessions automatically so you can resume your retro adventures at any moment.
 - **Engineered for Modern Mobile Performance:** Daxio is built with modern mobile optimization in mind.
+- Daxio brings a classic portable arcade experience directly to your mobile device.
 
 ## How to install
 

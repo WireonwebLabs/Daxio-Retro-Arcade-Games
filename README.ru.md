@@ -8,25 +8,25 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/Daxio-Retro-Arcade-Games?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/Daxio-Retro-Arcade-Games/total?style=flat-square" alt="Downloads" /></p>
 
-**Daxio** — Play classic 8-bit handheld games in one smooth collection
+**Daxio** — Играйте в классические 8-битные портативные игры в одной удобной коллекции
 
-[**⬇ Download Daxio APK**](https://github.com/WireonwebLabs/Daxio-Retro-Arcade-Games/releases/download/v15/Daxio-v15.apk) · [Все версии](https://github.com/WireonwebLabs/Daxio-Retro-Arcade-Games/releases) · [Сайт](https://wireonweblabs.netlify.app/app/daxio)
+[**⬇ Скачать Daxio APK**](https://github.com/WireonwebLabs/Daxio-Retro-Arcade-Games/releases/download/v15/Daxio-v15.apk) · [Все версии](https://github.com/WireonwebLabs/Daxio-Retro-Arcade-Games/releases) · [Сайт](https://wireonweblabs.netlify.app/app/daxio)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="Daxio banner" />
-  <img src="assets/screenshot-1.png" width="230" alt="Daxio screenshot 1" />
+  <img src="assets/screenshot-1.webp" width="230" alt="Daxio screenshot 1" />
   <img src="assets/screenshot-2.png" width="230" alt="Daxio screenshot 2" />
   <img src="assets/screenshot-3.png" width="230" alt="Daxio screenshot 3" />
-  <img src="assets/screenshot-4.png" width="230" alt="Daxio screenshot 4" />
+  <img src="assets/screenshot-4.webp" width="230" alt="Daxio screenshot 4" />
 </p>
 
 ## Возможности
 
-- **Key Features & Arcade Highlights:** Extensive 8-Bit Library: Enjoy a diverse selection of original retro genres, including top-down arcade shooters, scrolling action titles, maze puzzles, and pinball mechanics.
-- **Low Storage & Data Footprint:** Optimized architecture keeps the overall app footprint compact, allowing fast load times and smooth performance across supported hardware.
-- **Responsive Control Scheme:** Play with a modern, high-contrast, tactile virtual touch layout inspired by classic arcade controls.
-- **Seamless Session Progress:** Keep track of your high scores and record your gameplay sessions automatically so you can resume your retro adventures at any moment.
-- **Engineered for Modern Mobile Performance:** Daxio is built with modern mobile optimization in mind.
+- **Малый объем памяти и данных:** Оптимизированная архитектура сохраняет общий размер приложения компактным, обеспечивая быструю загрузку и плавную работу на поддерживаемом оборудовании.
+- **Схема отзывчивого управления:** Играйте с современной, высококонтрастной и тактильной виртуальной сенсорной раскладкой, вдохновленной классическими аркадными элементами управления.
+- **Беспрепятственный ход сеанса:** Следите за своими рекордами и автоматически записывайте игровые сеансы, чтобы вы могли возобновить свои ретро-приключения в любой момент.
+- **Разработан для современной мобильной производительности:** Daxio создан с учетом современной мобильной оптимизации.
+- Daxio переносит классическую портативную аркадную игру прямо на ваше мобильное устройство.
 
 ## Как установить
 
@@ -39,4 +39,4 @@
 
 Разработано [WireonwebLabs](https://wireonweblabs.netlify.app) · Поддержка: wireonweblabs@gmail.com
 
-<sub>Ключевые слова: daxio, retro & arcade, android games, retro games, arcade, mobile gaming, apk download</sub>
+<sub>Ключевые слова: даксио, ретро и аркада, андроид игры, ретро игры, аркада, мобильные игры, скачать APK</sub>
